@@ -10,6 +10,22 @@
 
 ---
 
+## 👥 Group Members
+
+| No. | Name | Student ID |
+|---:|---|---|
+| 1 | Hlina Girum | ATE/3417/14 |
+| 2 | Mistre Solomon | ATE/2545/14 |
+| 3 | Ruth Biniam | ATE/0179/14 |
+| 4 | Yabsra Mesfin | ATE/1814/14 |
+| 5 | Yosef Ahmedin | ATE/2719/14 |
+| 6 | Zerubabel Mesfin | ATE/0211/14 |
+
+## 🎥 Video Demonstration
+
+**Video Link:** [https://drive.google.com/file/d/1QJ8Zr9oMCflrMMPErNk8kduk7RV3VFW3/view?usp=sharing]
+
+
 ## 🎯 Rubric Alignment Overview
 
 | Assignment Requirement | Implementation in this Project | Verification / Location |
